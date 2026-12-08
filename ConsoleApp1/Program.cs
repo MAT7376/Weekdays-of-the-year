@@ -1,8 +1,6 @@
 ﻿//Amin Torabi
 //Dec 6
 //It's gonna tell you about week days after giving the number of the day and month
-using System.Runtime.Serialization;
-
 Console.Clear();
 Console.ForegroundColor=ConsoleColor.Red;
 Console.WriteLine("Tap to start");
